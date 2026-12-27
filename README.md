@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Gulshan Sharma 👋
 
-<!--
-**codewithcrafter/codewithcrafter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Web Developer from New Delhi, India. IT Head & Senior Web Developer at Buzzspire Media.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Business websites, e-commerce stores, admin panels, attendance systems
+
+## Tech stack
+
+PHP, MySQL, JavaScript, TypeScript, Next.js, HTML5, CSS3
+
+## Featured projects
+
+- [RIF_Attendance](https://github.com/codewithcrafter/RIF_Attendance): attendance system with face verification and GPS (PHP, MySQL)
+- [BusinessDoctor](https://github.com/codewithcrafter/BusinessDoctor-): IT services company website (PHP, MySQL)
+- [raisengo](https://github.com/codewithcrafter/raisengo): Raise India Foundation NGO website (Next.js)
+
+## Contact
+
+gulshankrs2111@gmail.com | [buzzspiremedia.com](https://buzzspiremedia.com)
