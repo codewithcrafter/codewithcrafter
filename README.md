@@ -7,6 +7,7 @@
 IT Head & Senior Web Developer at Buzzspire Media Pvt. Ltd. · New Delhi, India
 
 [![Email](https://img.shields.io/badge/gulshankrs2111%40gmail.com-2563eb?style=flat-square&logo=gmail&logoColor=white)](mailto:gulshankrs2111@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563eb?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gulshan-kumar-242115169)
 [![Repositories](https://img.shields.io/badge/Repositories-242938?style=flat-square&logo=github&logoColor=white)](https://github.com/codewithcrafter?tab=repositories)
 ![Profile views](https://komarev.com/ghpvc/?username=codewithcrafter&label=Profile+views&color=2563eb&style=flat-square)
 
@@ -127,4 +128,4 @@ Animated storefront front end with category browsing, search, product and checko
 
 ## Contact
 
-Have a project in mind, or want to talk about web development or AI? Write to me at [gulshankrs2111@gmail.com](mailto:gulshankrs2111@gmail.com).
+Have a project in mind, or want to talk about web development or AI? Connect with me on [LinkedIn](https://www.linkedin.com/in/gulshan-kumar-242115169) or write to me at [gulshankrs2111@gmail.com](mailto:gulshankrs2111@gmail.com).
