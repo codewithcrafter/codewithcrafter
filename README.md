@@ -1,4 +1,4 @@
-# Hi, I'm Gulshan Sharma 👋
+# Hi, I'm Gulshan Kumar 👋
 
 Full-Stack Web Developer from New Delhi, India. IT Head & Senior Web Developer at Buzzspire Media.
 
